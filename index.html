@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EaF5LfPDgJGUhCOl7n6XZMGCJ6qLn2XAn3r+GiTvpTA=' 'sha256-M4lZu10wVs2D8hwvFC8GYuHyqQ97yR+Qe8f5NsB+oLc='; style-src 'self' 'unsafe-inline'; img-src 'self' https: http: data:; frame-src 'none'; connect-src 'self' https: http:;" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EaF5LfPDgJGUhCOl7n6XZMGCJ6qLn2XAn3r+GiTvpTA=' 'sha256-zvXiBfYa7rezyt3UscJ58wcbp693wm7JeMNtPGfCvcw='; style-src 'self' 'unsafe-inline'; img-src 'self' https: http: data:; frame-src 'none'; connect-src 'self' https: http:;" />
   <title>Player Number One — Federated Profile &amp; Webring</title>
   <link rel="canonical" href="https://lnscorey.github.io/player-number-one/" />
   <meta name="description" content="Player Number One's federated profile &amp; webring" />
@@ -2645,7 +2645,7 @@
             const rawHub = (hubInput.value || '').trim();
             let parsedHub;
             try {
-              const candidate = /^https?:///i.test(rawHub) ? rawHub : 'https://' + rawHub;
+              const candidate = new RegExp('^https?://', 'i').test(rawHub) ? rawHub : 'https://' + rawHub;
               parsedHub = new URL(candidate);
               if (parsedHub.protocol !== 'https:' && parsedHub.protocol !== 'http:') parsedHub = null;
             } catch (e) {
@@ -2656,7 +2656,7 @@
               errEl.style.display = 'block';
               return;
             }
-            const cleanHub = parsedHub.origin + parsedHub.pathname.replace(//+$/, '');
+            const cleanHub = parsedHub.origin + parsedHub.pathname.replace(new RegExp('/+$'), '');
             try { localStorage.setItem(HUB_STORAGE_KEY, cleanHub); } catch (e) {}
             const frag = new URLSearchParams();
             frag.set('action', action);
