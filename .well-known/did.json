@@ -1,0 +1,40 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/did/v1",
+    "https://w3id.org/security/suites/ed25519-2020/v1"
+  ],
+  "id": "did:web:lnscorey.github.io:player-number-one",
+  "alsoKnownAs": [
+    "at://lnscorey.github.io",
+    "https://lnscorey.github.io/player-number-one"
+  ],
+  "verificationMethod": [
+    {
+      "id": "did:web:lnscorey.github.io:player-number-one#key-1",
+      "type": "Ed25519VerificationKey2020",
+      "controller": "did:web:lnscorey.github.io:player-number-one",
+      "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAu7lg9GO1sdKnYa0HQBK7IIHELKjfC6kkAQaxfaFL90Q=\n-----END PUBLIC KEY-----\n"
+    }
+  ],
+  "keyAgreement": [
+    {
+      "id": "did:web:lnscorey.github.io:player-number-one#key-agreement-1",
+      "type": "X25519KeyAgreementKey2020",
+      "controller": "did:web:lnscorey.github.io:player-number-one",
+      "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VuAyEAcUeb2c5nWfj05HtlkFfdakP/fmZekWHxT0e3R0piiXg=\n-----END PUBLIC KEY-----\n",
+      "publicKeyBase64Url": "cUeb2c5nWfj05HtlkFfdakP_fmZekWHxT0e3R0piiXg"
+    }
+  ],
+  "service": [
+    {
+      "id": "#webring",
+      "type": "WebringProfileService",
+      "serviceEndpoint": "https://lnscorey.github.io/player-number-one/api/manifest.json"
+    },
+    {
+      "id": "#atproto_pds",
+      "type": "AtprotoPersonalDataServer",
+      "serviceEndpoint": "https://bsky.social"
+    }
+  ]
+}

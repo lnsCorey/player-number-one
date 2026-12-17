@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lnscorey.github.io/player-number-one/sitemap.xml

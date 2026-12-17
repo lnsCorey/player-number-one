@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0.0",
+  "siteUrl": "https://lnscorey.github.io/player-number-one",
+  "did": "did:web:lnscorey.github.io:player-number-one",
+  "updatedAt": "2026-12-17T13:58:10.741Z",
+  "endpoints": {
+    "did": "/.well-known/did.json",
+    "profile": "/api/profile.json",
+    "albums": "/api/albums.json",
+    "items": "/api/items.json",
+    "connections": "/api/connections.json"
+  },
+  "stats": {
+    "albumCount": 0,
+    "photoCount": 0,
+    "itemCount": 0,
+    "friendCount": 0,
+    "webringCount": 0
+  },
+  "documents": {
+    "did": {
+      "sha256": "e2c12abb35a6cccba8a949930336f62ab91cd6d42de80ee7a847be6bbfd7fa01"
+    },
+    "profile": {
+      "sha256": "609e1e13628a28fa221b5d62b2bb9ae240cf02ec921a83855d8dd0a16483c727"
+    },
+    "albums": {
+      "sha256": "ed872896db4987b846f01fc1a99d2a4cdc8eea93a084f85a7f5e86e3f897ead0"
+    },
+    "items": {
+      "sha256": "5636351682b30d9a86274f90666e86368c71c5ad825ee0ca1fbae49b3d19945c"
+    },
+    "connections": {
+      "sha256": "6e21aa34bcbdfef8084bafa7c8c54af23f4b48e9827ae9335c4ced2367154292"
+    }
+  },
+  "proof": {
+    "type": "Ed25519Signature2020",
+    "created": "2026-12-17T13:58:10.741Z",
+    "verificationMethod": "did:web:lnscorey.github.io:player-number-one#key-1",
+    "signatureValue": "MiUIoyOqjFLFBeIk3Tz9XCX0vQ4W_73OskptjrHA0WTkQwrQ3OtzZQpxG96BQUyUwpE-4raYxDlkbOy6zaUeCw"
+  }
+}
